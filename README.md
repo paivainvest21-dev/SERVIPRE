@@ -2,6 +2,10 @@
 
 Site institucional e landing page responsiva desenvolvida para a **SERVIPRE**, empresa especializada em obras, reformas, projetos, fábrica de lajes/ferragens e fornecimento de materiais de construção em **Salvador - BA**.
 
+## 🔗 Demo
+
+Acesse o site publicado: **https://servipre.netlify.app/**
+
 ## Visão Geral
 
 O projeto foi estruturado com foco em conversão e atendimento consultivo, permitindo que clientes solicitem orçamentos de obras, serviços de engenharia/carpintaria e cotação de materiais de construção diretamente pelo WhatsApp, sem atritos de checkout tradicional.
